@@ -102,9 +102,10 @@ akamaitechnologies.com
 akamaitechnologies.net
 edgekey.net
 
-# --- PostHog dashboard and sign-in (exact hosts only) ---
+# --- PostHog dashboard, sign-in and app assets (exact hosts only) ---
 # Keep PostHog collection/telemetry hosts subject to existing blocklists.
 @@|us.posthog.com|
 @@|oauth.posthog.com|
+@@|app-static-prod.posthog.com|
 
 # --- END OF FILE ---
